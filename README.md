@@ -1,8 +1,4 @@
-<a href="https://godoy-portfolio.vercel.app">
-  <img src="./banner.svg" alt="Rafael Godoy, frontend engineer. Angular, TypeScript, React." width="100%">
-</a>
-
-These blocks come from [my portfolio](https://godoy-portfolio.vercel.app), where you can push them around and break them.
+# Rafael Godoy
 
 I am a frontend engineer with 4 years building software, mostly in **Angular, TypeScript and RxJS**, with React, Next.js and Node.js. I live in Goiânia, Brazil, and I am open to remote roles.
 
