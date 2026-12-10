@@ -1,17 +1,25 @@
-# Rafael Godoy
+<a href="https://godoy-portfolio.vercel.app">
+  <img src="./banner.svg" alt="Rafael Godoy, frontend engineer. Angular, TypeScript, React." width="100%">
+</a>
 
-Frontend engineer with 4 years building software, mostly in **Angular, TypeScript and RxJS**, with React, Next.js and Node.js. Based in Goiânia, Brazil, and open to remote roles.
+These blocks come from [my portfolio](https://godoy-portfolio.vercel.app), where you can push them around and break them.
 
-**Portfolio:** [godoy-portfolio.vercel.app](https://godoy-portfolio.vercel.app) | **LinkedIn:** [rafael-godoy](https://www.linkedin.com/in/rafael-godoy-389674254/) | **Email:** rafaelrsi108@gmail.com
+I am a frontend engineer with 4 years building software, mostly in **Angular, TypeScript and RxJS**, with React, Next.js and Node.js. I live in Goiânia, Brazil, and I am open to remote roles.
 
-## What I have been doing
+[Portfolio](https://godoy-portfolio.vercel.app) | [Résumé](https://godoy-portfolio.vercel.app/rafael-godoy-resume.pdf) | [LinkedIn](https://www.linkedin.com/in/rafael-godoy-389674254/) | [Email](mailto:rafaelrsi108@gmail.com)
 
-- **Payments at Shuffle Up.** Two years on a payments platform in Angular 21, RxJS and signals, with micro-frontends in an Nx monorepo. I owned a direct bank payment integration from the technical study to the code, and took stuck login and deposit sessions from about 740 a day to about 1 on one brand. Promoted from junior to L4 in 11 months.
-- **Open source.** Fixes accepted by the maintainers of libraries I use at work:
-  - [ng-select](https://github.com/ng-select/ng-select/pull/2926): a custom placeholder stayed visible while typing. Shipped in 24.2.2.
-  - [Ionic Framework](https://github.com/ionic-team/ionic-framework/pull/31856): the swipe back gesture revealed a stale page in `@ionic/angular`. Merged with an end to end test.
-- **Full stack before that.** React and Next.js front ends and Node.js APIs with PostgreSQL at ABE Eventos and VFlows.
-- **Games on the side.** I also build Roblox games as a freelancer, including LiveOps on a game that peaked at over 1,000,000 concurrent players.
+## Open source
+
+Fixes accepted by the maintainers of libraries I use at work.
+
+- [Ionic Framework](https://github.com/ionic-team/ionic-framework/pull/31856), 52k stars. The swipe back gesture revealed a stale page in `@ionic/angular`. Merged with an end to end test.
+- [ng-select](https://github.com/ng-select/ng-select/pull/2926), 3k stars. A custom placeholder stayed visible while the user was typing. Shipped in version 24.2.2.
+
+## Work
+
+- **Shuffle Up, payments platform.** Two years in Angular 21, RxJS and signals, with micro-frontends in an Nx monorepo. I owned a direct bank payment integration from the technical study to the code, and took stuck login and deposit sessions from about **740 a day to about 1** on one brand. Promoted from junior to L4 in 11 months.
+- **ABE Eventos and VFlows, full stack.** React and Next.js front ends and Node.js APIs with PostgreSQL.
+- **Roblox games, freelance.** LiveOps on a game that peaked at over 1,000,000 concurrent players.
 
 ## Tools
 
