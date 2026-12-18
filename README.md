@@ -1,6 +1,6 @@
 # Rafael Godoy
 
-I am a frontend engineer with 4 years building software, mostly in **Angular, TypeScript and RxJS**, with React, Next.js and Node.js. I live in Goiânia, Brazil, and I am open to remote roles.
+I am a frontend engineer with 4 years building software, mostly in **Angular, TypeScript and RxJS**, with React, Next.js and Node.js. I live in Goiânia, Brazil.
 
 [Portfolio](https://godoy-portfolio.vercel.app) | [Résumé](https://godoy-portfolio.vercel.app/rafael-godoy-resume.pdf) | [LinkedIn](https://www.linkedin.com/in/rafael-godoy-389674254/) | [Email](mailto:rafaelrsi108@gmail.com)
 
